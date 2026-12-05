@@ -2,53 +2,37 @@
 
 # Prakhyat Maurya
 
-**Software Development · Desktop Applications · Developer Tools**
+**Software Development · Full-Stack, Mobile & Desktop**
 
-I build practical, local-first software with a focus on performance, usability, and clean interfaces.
+I'm a final-year BCA student building apps, browser tools, and Windows utilities.
 
-[Projects](#selected-projects) · [Technologies](#technologies) · [Currently exploring](#currently-exploring) · [GitHub](https://github.com/prakhyat798?tab=repositories)
+[Featured projects](#featured-projects) · [Desktop projects](#desktop-projects) · [Technologies](#technologies)
 
 </div>
 
 ---
 
-### About
+### Featured projects
 
-My work spans desktop utilities, privacy-focused browser tools, and learning applications. I'm interested in the details that make software feel fast, reliable, and intuitive.
+**[FoodBridge](https://github.com/prakhyat798/food-bridge)** · Flutter, Supabase, PostgreSQL  
+A food rescue app and website that share a backend. Donors post surplus food, NGOs request it, and riders track deliveries. A single database transaction matches a donation to a request and creates the rider job. [Screenshots](https://github.com/prakhyat798/food-bridge#screenshots) · [Local demo with sample data](https://github.com/prakhyat798/food-bridge#2-run-the-app)
 
-I enjoy working across the stack — from native desktop interfaces and system monitoring to web apps and Flutter.
+**[EduFlow](https://github.com/prakhyat798/eduflow)** · Flutter, Dart  
+A study app with AI-assisted roadmaps, short lessons, quizzes, notes, and a focus timer.
 
-### Selected projects
+**[CipherVault](https://github.com/prakhyat798/CipherVault)** · JavaScript, Web Crypto  
+A browser extension prototype for encrypted password storage and time-based one-time codes. The testbench uses sample credentials.
 
-| Project | What it does | Built with |
-| :--- | :--- | :--- |
-| **[Dovy File Manager](https://github.com/prakhyat798/dovy-file-manager)** | Local-first file manager with multi-pane workflows, previews, and file tools. | Rust · GPUI |
-| **[CipherVault](https://github.com/prakhyat798/CipherVault)** | Browser-based encrypted password vault with integrated TOTP authentication. | JavaScript · Web Crypto |
-| **[EduFlow](https://github.com/prakhyat798/eduflow)** | AI-assisted study planning, micro-lessons, and productivity tools. | Flutter · Dart |
-| **[NEXUS System Monitor](https://github.com/prakhyat798/System-Monitor)** | Real-time Windows hardware monitoring with a compact desktop overlay. | Python · CustomTkinter |
-| **[Nova PDF](https://github.com/prakhyat798/nova-pdf)** | Client-side PDF and document utilities with local processing. | React · TypeScript |
-| **[Image Enhancer](https://github.com/prakhyat798/Image-Enhancer)** | Offline image upscaling and GPU-accelerated super-resolution. | Python · Real-ESRGAN |
+### Desktop projects
+
+- **[Dovy File Manager](https://github.com/prakhyat798/dovy-file-manager)** · A multi-pane file manager with previews, built in Rust and GPUI.
+- **[NEXUS System Monitor](https://github.com/prakhyat798/System-Monitor)** · A Windows hardware monitor with a compact desktop overlay, built in Python.
+- **[Image Enhancer](https://github.com/prakhyat798/Image-Enhancer)** · Local image upscaling with Python and Real-ESRGAN.
 
 ### Technologies
 
-**Languages** — Rust · Python · Java · JavaScript · TypeScript · Dart · C#
+- **Languages:** Dart, JavaScript, Python, Java, Rust
+- **App development:** Flutter, Web Crypto, GPUI, CustomTkinter
+- **Data and tools:** PostgreSQL, Supabase, Git, Linux, Windows
 
-**Frameworks & UI** — Flutter · React · GPUI · CustomTkinter
-
-**Tools & platforms** — Git · GitHub · Linux · Windows
-
-### Currently exploring
-
-- Building efficient desktop software and native-feeling interfaces
-- System utilities, automation, and developer workflows
-- Improving application architecture and performance
-
----
-
-<div align="center">
-
-[**Explore all repositories**](https://github.com/prakhyat798?tab=repositories)
-
-<sub>Thoughtful software. Less noise, more utility.</sub>
-
-</div>
+[Browse all repositories](https://github.com/prakhyat798?tab=repositories)
